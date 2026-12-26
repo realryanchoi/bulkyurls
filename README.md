@@ -1,13 +1,23 @@
 # BulkyURLs
 
-BulkyURLs is a Chrome extension (Manifest V3) for managing large numbers of URLs without leaving the browser. Its headline feature is a drag-select tool that lets you rubber-band over links on any page and instantly collect, open, or copy them in bulk.
+Drag a box over links on any page to collect them, then clean, copy, save or open the whole list in batches from Chrome's side panel.
+
+**[Add to Chrome](https://chromewebstore.google.com/detail/bulkyurls/elemnagnlbdkgaaceepechgofgepelde)** · Free, no account, no tracking · [Privacy policy](PRIVACY.md)
+
+![Holding Shift and dragging a box over a page of links, then opening the side panel with all of them listed](screenshots/drag-select.gif)
+
+| Clean the list | Open in batches |
+|---|---|
+| ![Side panel with line, valid, duplicate and domain counts](screenshots/2-clean-list.png) | ![Batch settings at five URLs at a time, two seconds apart](screenshots/3-batch-open.png) |
+| **Copy links from open tabs** | **Save lists you reuse** |
+| ![Tabs section with four tabs checked](screenshots/4-copy-tabs.png) | ![Saved lists section with three lists](screenshots/5-saved-lists.png) |
 
 ---
 
 ## Features
 
 ### Drag-Select Links
-Hold **Shift** + left-click-drag over any area of a page. A dotted selection box appears, and every link it touches is highlighted in red. The extension badge on the toolbar shows the live count of selected links. When you release the mouse, the selection is captured and the badge updates to the final count.
+Hold **Shift** + left-click-drag over any area of a page. A dotted selection box appears, and every link it touches is highlighted. A label beside the cursor shows the live count. When you release the mouse, the selection is captured and the toolbar badge shows the final count.
 
 ### Side Panel
 Click the BulkyURLs toolbar icon to dock the panel beside the page — it stays open while you browse, and after a drag selection the selected URLs appear in the textarea automatically.
@@ -104,15 +114,13 @@ url
 
 ### Context Menu
 Right-click on any page to access:
-- **Open selected links with BulkyURLs** — opens links from text selection
-- **Copy page links to BulkyURLs** — collects all links on the page
+- **Add link to BulkyURLs** (on a link) — adds that link to the list
+- **Copy visible page links to BulkyURLs** (on the page) — collects the links currently in view
 
 ### Drag-select Settings
 The **Drag-select** card on the Settings tab configures the selection feature:
 - Change the activation trigger (mouse button + held key)
-- Choose whether selected links open as new tabs or in a new window
 - Change the selection box colour
-- Toggle smart select (skip nav and boilerplate links inside the box)
 - Turn drag-select off on specific sites (one per line)
 
 ### Design
@@ -132,7 +140,9 @@ Type is Inter with the system UI stack behind it; monospace is reserved for data
 
 ---
 
-## Installation (Developer / Unpacked)
+## Installation
+
+Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/bulkyurls/elemnagnlbdkgaaceepechgofgepelde), or load it unpacked for development:
 
 1. Clone or download this repository.
 2. Open Chrome and navigate to `chrome://extensions`.
@@ -146,10 +156,10 @@ Type is Inter with the system UI stack behind it; monospace is reserved for data
 
 1. Navigate to any content-rich page (news site, search results, etc.).
 2. Hold **Shift** and left-click-drag to draw a selection box over links.
-3. The links highlight red; the toolbar badge shows the count.
+3. The links are highlighted and a label beside the cursor shows the count.
 4. Release the mouse — the selection is captured.
 5. Click the BulkyURLs icon — the side panel opens with the selected URLs already in the textarea.
-6. Use **Open in Tabs** (or **New Window**) to open them all, or **Copy** the list to use elsewhere.
+6. Use **Open N tabs** (or **New window**) to open them all, or **Copy** the list to use elsewhere.
 
 ---
 
