@@ -1,6 +1,6 @@
 {
   "name": "BulkyURLs",
-  "description": "Manage a large number of URLs without having to go back-and-forth between the browser.",
+  "description": "Drag a box over links on any page to collect them, then clean, copy, save or open the whole list in batches from the side panel.",
   "version": "0.7.1",
   "manifest_version": 3,
   "permissions": [
